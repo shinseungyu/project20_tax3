@@ -184,7 +184,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
           strategy="beforeInteractive"
         />
-        <meta name="naver-site-verification" content="120e4d4a2c794503ebfed7f8b7a5a48fe3c5da1f" />
+        <meta name="naver-site-verification" content="ce84854b602c853b40e9685f63bd9fa5e7f1eba8" />
         <Script
           async
           src="https://www.googletagmanager.com/gtag/js?id=G-0MBXYNK6XV"
