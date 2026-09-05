@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: '쿠키 정책 | 청년미래적금',
-  description: '청년미래적금 계산기 서비스의 쿠키 정책입니다.',
+  title: '쿠키 정책 | 해외직구 관세계산기',
+  description: '해외직구 관세계산기(importtaxcalc.com) 서비스의 쿠키 정책입니다.',
   alternates: { canonical: '/cookie-policy' },
 }
 

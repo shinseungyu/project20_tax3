@@ -58,6 +58,14 @@ export function SiteHeader() {
               관세 가이드
             </Link>
           </li>
+          <li>
+            <Link
+              href="/board"
+              className="text-sm font-medium text-muted-foreground transition-colors hover:text-emerald-600 font-semibold"
+            >
+              직구 정보
+            </Link>
+          </li>
         </ul>
 
         {/* Mobile toggle */}
@@ -114,6 +122,15 @@ export function SiteHeader() {
                 onClick={() => setMobileMenuOpen(false)}
               >
                  📚 관세 정보 센터
+              </Link>
+            </li>
+            <li>
+              <Link
+                href="/board"
+                className="block text-base font-semibold text-emerald-600 hover:opacity-80"
+                onClick={() => setMobileMenuOpen(false)}
+              >
+                 📝 직구 정보 게시판
               </Link>
             </li>
           </ul>

@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: '개인정보 처리방침 | 청년미래적금',
-  description: '청년미래적금 만기수령계산기 서비스의 개인정보 처리방침입니다.',
+  title: '개인정보 처리방침 | 해외직구 관세계산기',
+  description: '해외직구 관세계산기(importtaxcalc.com) 서비스의 개인정보 처리방침입니다.',
   alternates: { canonical: '/privacy-policy' },
 }
 
@@ -15,7 +15,7 @@ export default function PrivacyPolicyPage() {
       <div className="space-y-12 leading-relaxed">
         <section>
           <h2 className="mb-4 border-b border-border pb-2 text-xl font-bold">1. 개요</h2>
-          <p>본 개인정보 처리방침은 <strong>importtaxcalc.com</strong> (이하 &quot;사이트&quot;)이 운영하는 &quot;청년미래적금 계산기&quot; 서비스와 관련하여, 이용자의 개인정보를 어떻게 수집·이용·보호하는지를 설명합니다. 본 사이트를 이용함으로써 이 방침에 동의하는 것으로 간주합니다.</p>
+          <p>본 개인정보 처리방침은 <strong>importtaxcalc.com</strong> (이하 &quot;사이트&quot;)이 운영하는 &quot;해외직구 관세 계산기&quot; 서비스와 관련하여, 이용자의 개인정보를 어떻게 수집·이용·보호하는지를 설명합니다. 본 사이트를 이용함으로써 이 방침에 동의하는 것으로 간주합니다.</p>
         </section>
 
         <section>

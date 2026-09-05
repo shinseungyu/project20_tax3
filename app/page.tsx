@@ -808,6 +808,27 @@ function ContentSections() {
             desc: "미국·일본·중국·유럽 등 7개국 면세 한도와 인기 쇼핑몰을 비교합니다.",
             color: "hover:border-violet-300 hover:bg-violet-50/40",
           },
+          {
+            href: "/japan-guide",
+            icon: "🇯🇵",
+            title: "일본 직구 가이드",
+            desc: "엔화 결제 환산과 일본 쇼핑몰 직구에서 주의할 점을 정리했습니다.",
+            color: "hover:border-rose-300 hover:bg-rose-50/40",
+          },
+          {
+            href: "/liquor-guide",
+            icon: "🥃",
+            title: "주류 관세 가이드",
+            desc: "와인·맥주는 관세 위에 주세와 교육세가 더 붙습니다. 계산 구조를 확인하세요.",
+            color: "hover:border-amber-300 hover:bg-amber-50/40",
+          },
+          {
+            href: "/board",
+            icon: "📝",
+            title: "직구 정보 게시판",
+            desc: "CIF 과세가격, 목록통관 배제 품목, 품목별 세율 등 실무 정보를 모았습니다.",
+            color: "hover:border-emerald-300 hover:bg-emerald-50/40",
+          },
         ].map((item) => (
           <Link key={item.href} href={item.href}
             className={`group flex flex-col p-5 rounded-2xl border-2 border-gray-200 bg-white transition-all duration-200 ${item.color}`}>

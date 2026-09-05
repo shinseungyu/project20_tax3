@@ -69,9 +69,9 @@ export const metadata: Metadata = {
     shortcut: '/favicon.ico',
     apple: '/favicon.ico',
   },
-  verification: {
-    google: '여기에_구글_인증코드_입력',
-  },
+  // verification.google 에 '여기에_구글_인증코드_입력' 이라는 플레이스홀더가 들어 있었다.
+  // 그대로 렌더되면 google-site-verification 메타태그에 쓰레기 값이 실린다.
+  // 실제 코드를 받으면 그때 되살린다.
   other: {
     "google-adsense-account": "ca-pub-5378247298190063"
   }
